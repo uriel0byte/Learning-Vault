@@ -126,7 +126,7 @@ This is the overall linear plan. I move items from here into the Backlog and Act
 
 Platforms I actually use.
 
-- **Labs:** [LabEx](https://labex.io/users/uriel0byte-11746032) | [PicoCTF](https://play.picoctf.org/users/urielbyte) | [CyberDefenders](https://cyberdefenders.org/p/poseidon.smash) | [SecurityBlueTeamLab](https://blueteamlabs.online/home/user/82d77b7cbeca1bbfed8b49) | [LetsDefend](https://app.letsdefend.io/user/urielbyte) | [Hack The Box](https://app.hackthebox.com/profile/#2566537) | [TryHackMe](https://tryhackme.com/p/poseidon.smash)
+- **Labs:** [LabEx](https://labex.io/users/uriel0byte-11746032) | [PicoCTF](https://play.picoctf.org/users/urielbyte) | [CyberDefenders](https://cyberdefenders.org/p/poseidon.smash) | [SecurityBlueTeamLab](https://blueteamlabs.online/home/user/82d77b7cbeca1bbfed8b49) | [LetsDefend](https://app.letsdefend.io/user/urielbyte) | [Hack The Box](https://app.hackthebox.com/profile/#2566537) | [TryHackMe](https://tryhackme.com/p/urielbyte)
 - **Roadmaps:** [Roadmap.sh Profile](https://roadmap.sh/u/urielbyte) | [90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity/tree/main)
 - **AI Tools:** NotebookLM (summaries and quizzes) | Gemini and Claude (CTF and report help) | Perplexity (review)
 - **Knowledge Bases:** [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge?tab=readme-ov-file#manualshowtostutorials-toc)
