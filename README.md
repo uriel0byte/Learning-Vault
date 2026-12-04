@@ -24,8 +24,8 @@ One lab project, one free certificate, two exams already paid for, and applicati
 
 ### Checkpoints
 
-- **December:** GCP billing checked (instance cancelled), both READMEs updated, lab repo created. Phase 1 on the free tier.
-- **Early January:** Start both trials once Phase 1 is done and I have read the Phase 2 to 4 steps. While the trials run, work 6 to 7 hours a week by adding one weekend session in place of LetsDefend.
+- **December:** GCP billing checked (instance cancelled), both READMEs updated, lab repo created.
+- **Early January:** Phase 1 on the free tier. Start both trials once Phase 1 is done and I have read the Phase 2 to 4 steps. While the trials run, work 6 to 7 hours a week by adding one weekend session in place of LetsDefend.
 - **Jan 31:** Lab phases 2 to 4 built and written up. BTJA done.
 - **February:** Lab report linked from my GitHub profile and LinkedIn. Applications start.
 - **Feb 28:** Both CyberWarFare exams done.
